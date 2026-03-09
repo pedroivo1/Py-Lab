@@ -1,0 +1,88 @@
+{
+    "disk_name": "/dev/nvme0n1",
+    "disk_model": "NVMe Solid State Drive",
+    "total_size_gib": 1000,
+    "partitions": [
+        {
+            "partition": "/dev/nvme0n1p1",
+            "fs": "fat32",
+            "mount": "/boot",
+            "start": 0.0,
+            "size": 1.0,
+            "used": 0.01,
+            "flags": "uefi"
+        },
+        {
+            "partition": "/dev/nvme0n1p2",
+            "fs": "ext4",
+            "mount": "/",
+            "start": 1.0,
+            "size": 90.0,
+            "used": 0.01,
+            "flags": ""
+        },
+        {
+            "partition": "/dev/nvme0n1p4",
+            "fs": "ext4",
+            "mount": "/",
+            "start": 91.0,
+            "size": 44.0,
+            "used": 0.01,
+            "flags": ""
+        },
+        {
+            "partition": "/dev/nvme0n1p3",
+            "fs": "ext4",
+            "mount": "/home",
+            "start": 900.0,
+            "size": 100.0,
+            "used": 0.01,
+            "flags": ""
+        },
+        {
+            "partition": "/dev/nvme0n1p5",
+            "fs": "ext4",
+            "mount": "",
+            "start": 135.0,
+            "size": 44.0,
+            "used": 0.01,
+            "flags": ""
+        },
+        {
+            "partition": "/dev/nvme0n1p6",
+            "fs": "ext4",
+            "mount": "",
+            "start": 179.0,
+            "size": 44.0,
+            "used": 0.01,
+            "flags": ""
+        },
+        {
+            "partition": "/dev/nvme0n1p7",
+            "fs": "ext4",
+            "mount": "",
+            "start": 223.0,
+            "size": 44.0,
+            "used": 0.01,
+            "flags": ""
+        },
+        {
+            "partition": "/dev/nvme0n1p8",
+            "fs": "ext4",
+            "mount": "",
+            "start": 267.0,
+            "size": 44.0,
+            "used": 0.01,
+            "flags": ""
+        },
+        {
+            "partition": "/dev/nvme0n1p9",
+            "fs": "ext4",
+            "mount": "",
+            "start": 311.0,
+            "size": 44.0,
+            "used": 0.01,
+            "flags": ""
+        }
+    ]
+}
